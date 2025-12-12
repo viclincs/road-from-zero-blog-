@@ -1,0 +1,7 @@
+{
+  "name": "Personal Blog",
+  "description": "A sophisticated, warm, and interactive personal blog for first-generation low-income students focusing on finance, travel, and personal stories.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
